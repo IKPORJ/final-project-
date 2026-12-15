@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hobby | Your Name</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Your Name</a>
+      <button id="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="html-cheatsheet.html">HTML Cheat Sheet</a></li>
+        <li><a href="hobby.html" class="active">Hobby</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">My Hobby: Games</h1>
+    <p class="page-intro">I enjoy strategy games. Play a round of tic-tac-toe below!</p>
+
+    <section class="card">
+      <h2>Tic-Tac-Toe</h2>
+
+      <div class="game-controls">
+        <label for="mode">Mode:</label>
+        <select id="mode">
+          <option value="computer">Player vs Computer</option>
+          <option value="two">Two Players</option>
+        </select>
+        <button id="new-round" class="btn secondary">New Round</button>
+        <button id="reset-scores" class="btn">Reset Scores</button>
+      </div>
+
+      <p id="status" aria-live="polite"></p>
+      <div id="board" role="grid" aria-label="Tic-tac-toe board"></div>
+    </section>
+
+    <div class="grid-2">
+      <section class="card">
+        <h2>Scoreboard</h2>
+        <table>
+          <thead>
+            <tr><th>X Wins</th><th>O Wins</th><th>Draws</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="score" id="score-x">0</td>
+              <td class="score" id="score-o">0</td>
+              <td class="score" id="score-draw">0</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>How to Play</h2>
+        <ol>
+          <li>X always goes first.</li>
+          <li>Click an empty square to place your mark.</li>
+          <li>Get three in a row (across, down, or diagonal) to win.</li>
+          <li>If all nine squares fill up, it is a draw.</li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
