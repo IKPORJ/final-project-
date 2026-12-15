@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Cheat Sheet | Juliet Ikpor</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="about.html" class="logo">Juliet Ikpor</a>
+      <button id="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul id="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="html-cheatsheet.html" class="active">HTML Cheat Sheet</a></li>
+        <li><a href="hobby.html">Hobby</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">HTML Cheat Sheet</h1>
+    <p class="page-intro">A quick reference of HTML elements I use. Search, filter by category, and copy examples.</p>
+
+    <form class="filter-bar" id="filter-form" onsubmit="return false">
+      <label for="search" class="sr-only">Search elements</label>
+      <input type="search" id="search" placeholder="Search elements (try: table)">
+      <label for="category" class="sr-only">Category</label>
+      <select id="category">
+        <option value="all">All categories</option>
+      </select>
+    </form>
+
+    <p id="result-count" aria-live="polite"></p>
+    <div class="table-wrap">
+      <table class="cheat-table">
+        <thead>
+          <tr><th>Element</th><th>Category</th><th>What it does</th><th>Example</th><th>Copy</th></tr>
+        </thead>
+        <tbody id="cheat-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Juliet Ikpor</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
