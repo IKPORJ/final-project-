@@ -7,6 +7,39 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div id="loader" role="status" aria-label="Loading">
+    <div class="loader-box">
+      <div class="loader-avatar" aria-hidden="true">JI</div>
+      <h1>Juliet Ikpor</h1>
+      <p>Loading Juliet's website...</p>
+      <div class="loader-track"><div class="loader-bar"></div></div>
+      <p class="loader-percent" id="loader-percent">0%</p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var nav = performance.getEntriesByType("navigation")[0];
+      var type = nav ? nav.type : "navigate";
+      var internal = document.referrer !== "" && document.referrer.indexOf(location.host) !== -1;
+      var loader = document.getElementById("loader");
+
+      // Skip the loader when moving between pages inside the site
+      if (type === "navigate" && internal) {
+        loader.style.display = "none";
+        return;
+      }
+
+      var percentEl = document.getElementById("loader-percent");
+      var start = Date.now();
+      function tick() {
+        var percent = Math.min(100, Math.round((Date.now() - start) / 30));
+        percentEl.textContent = percent + "%";
+        if (percent < 100) requestAnimationFrame(tick);
+      }
+      tick();
+      setTimeout(function () { loader.style.display = "none"; }, 3500);
+    })();
+  </script>
   <header>
     <nav class="navbar">
       <a href="about.html" class="logo">Juliet Ikpor</a>
@@ -77,6 +110,7 @@
   <script src="js/main.js"></script>
 </body>
 </html>
+
 
 
 

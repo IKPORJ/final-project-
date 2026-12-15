@@ -2,51 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="4; url=about.html">
-  <title>Loading | Juliet Ikpor</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: "Segoe UI", Arial, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; background: linear-gradient(135deg, #1d3557, #2b4c7e); color: #fff; }
-    .box { text-align: center; padding: 1.5rem; max-width: 420px; width: 100%; }
-    .avatar { width: 110px; height: 110px; margin: 0 auto; border-radius: 50%; border: 3px solid #f4a259; display: flex; align-items: center; justify-content: center; font-size: 2.4rem; font-weight: 700; animation: float 1.6s ease-in-out infinite alternate; }
-    h1 { margin: 1rem 0 0.3rem; font-size: clamp(1.8rem, 6vw, 2.4rem); }
-    .track { height: 10px; background: rgba(255,255,255,0.2); border-radius: 999px; overflow: hidden; margin-top: 1.5rem; }
-    .bar { height: 100%; width: 0; background: #f4a259; animation: fill 3s linear forwards; }
-    .percent { margin-top: 0.6rem; color: #dbe4f5; }
-    a { color: #dbe4f5; font-size: 0.9rem; }
-    @keyframes float { to { transform: translateY(-10px); } }
-    @keyframes fill { to { width: 100%; } }
-  </style>
+  <meta http-equiv="refresh" content="0; url=about.html">
+  <title>Juliet Ikpor</title>
 </head>
 <body>
-  <main class="box">
-    <div class="avatar" aria-hidden="true">JI</div>
-    <h1>Juliet Ikpor</h1>
-    <p id="text" role="status">Loading Juliet's website...</p>
-    <div class="track"><div class="bar"></div></div>
-    <p class="percent" id="percent">0%</p>
-    <a href="about.html">Skip</a>
-  </main>
-
-  <script>
-    var percentEl = document.getElementById("percent");
-    var textEl = document.getElementById("text");
-    var startTime = Date.now();
-
-    function tick() {
-      var percent = Math.min(100, Math.round((Date.now() - startTime) / 30));
-      percentEl.textContent = percent + "%";
-      if (percent < 100) {
-        requestAnimationFrame(tick);
-      }
-    }
-    tick();
-
-    setTimeout(function () {
-      textEl.textContent = "Welcome!";
-      window.location.href = "about.html";
-    }, 3000);
-  </script>
+  <p>Redirecting... <a href="about.html">Click here if nothing happens</a></p>
+  <script>window.location.replace("about.html");</script>
 </body>
 </html>
